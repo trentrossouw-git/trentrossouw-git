@@ -1,16 +1,15 @@
-## Hi there 👋
+## Trent Rossouw
 
-<!--
-**trentrossouw-git/trentrossouw-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year maths and stats student at the University of Melbourne (applied maths). Finishing mid-2028.
 
-Here are some ideas to get you started:
+Mostly working in Python and SQL at the moment, and picking up machine learning this year. Keen on internships in data or analytics, in Melbourne or Hong Kong.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- Melbourne foot traffic: City of Melbourne pedestrian sensor data, SQL + pandas, Power BI dashboard (in progress)
+- Customer churn: Identifying which customers leave, and whether a retention offer is worth it (in progress)
+
+### Stack
+Python (pandas, NumPy, matplotlib), SQL, C, LaTeX, Excel
+
+### Contact
+trent.rossouw@gmail.com · [LinkedIn](https://www.linkedin.com/in/trent-rossouw-72577b301/)
