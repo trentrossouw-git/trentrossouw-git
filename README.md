@@ -12,4 +12,4 @@ Mostly working in Python and SQL at the moment, and picking up machine learning 
 Python (pandas, NumPy, matplotlib), SQL, C, LaTeX, Excel
 
 ### Contact
-trent.rossouw@gmail.com · [LinkedIn](https://www.linkedin.com/in/trent-rossouw-72577b301/)
+trent.rossouw@gmail.com · [LinkedIn](https://www.linkedin.com/in/trent-rossouw/)
